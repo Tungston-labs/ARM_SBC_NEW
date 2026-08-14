@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Board placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1522"/>
+      <stop offset="100%" stop-color="#2b2436"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d3550"/>
+      <stop offset="100%" stop-color="#2a2435"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8963D3"/>
+      <stop offset="100%" stop-color="#a64cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect x="48" y="52" width="304" height="196" rx="12" fill="url(#board)" stroke="#8963D3" stroke-width="2" stroke-opacity="0.45"/>
+  <rect x="72" y="76" width="72" height="72" rx="6" fill="#1e1a28" stroke="#9a6bff" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="80" y="84" width="56" height="56" rx="4" fill="#0d0a12"/>
+  <circle cx="104" cy="104" r="6" fill="#8963D3" opacity="0.9"/>
+  <circle cx="120" cy="120" r="4" fill="#c8b6ff" opacity="0.6"/>
+  <path d="M168 88h120M168 108h96M168 128h108M168 148h80" stroke="#9a6bff" stroke-width="2" stroke-linecap="round" stroke-opacity="0.35"/>
+  <circle cx="296" cy="88" r="10" fill="#8963D3" opacity="0.5"/>
+  <circle cx="320" cy="112" r="8" fill="#8963D3" opacity="0.35"/>
+  <circle cx="280" cy="200" r="12" fill="#1e1a28" stroke="#9a6bff" stroke-width="1.5" stroke-opacity="0.5"/>
+  <circle cx="312" cy="200" r="12" fill="#1e1a28" stroke="#9a6bff" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect x="72" y="168" width="40" height="16" rx="3" fill="#8963D3" opacity="0.25"/>
+  <rect x="120" y="168" width="40" height="16" rx="3" fill="#8963D3" opacity="0.18"/>
+  <rect x="168" y="168" width="40" height="16" rx="3" fill="#8963D3" opacity="0.18"/>
+  <rect x="72" y="192" width="56" height="12" rx="2" fill="url(#accent)" opacity="0.3"/>
+  <text x="200" y="268" text-anchor="middle" fill="#9a6bff" font-family="Urbanist, sans-serif" font-size="13" font-weight="600" opacity="0.7">ARM-SBC Board</text>
+</svg>
