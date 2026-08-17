@@ -17,6 +17,9 @@ export const SectionKicker = styled.p`
   font-family: 'Urbanist', sans-serif;
   font-size: 0.9rem;
   font-weight: 800;
+  @media (min-width: 1024px) and (max-width: 1439px) {
+  font-size: 0.8rem;
+}
 `;
 
 export const SectionTitle = styled.h2`
@@ -26,14 +29,15 @@ export const SectionTitle = styled.h2`
   font-size: clamp(1.65rem, 3.2vw, 2rem);
   font-weight: 500;
   line-height: 1.12;
+
 `;
 
 export const SectionText = styled.p`
-  margin: 0 0 1.3rem;
   color: ${muted};
   font-family: 'Urbanist', sans-serif;
   font-size: clamp(0.95rem, 1.25vw, 1.04rem);
   line-height: 1.8;
+  
 `;
 
 export const BandSection = styled.section`
@@ -136,7 +140,27 @@ export const CenterText = styled.div`
   margin: 0 auto 2rem;
   text-align: center;
 `;
-
+export const CheckWhyItem = styled.div`
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.85;
+  text-align: left;
+  
+  img {
+    width: 19px;
+    height: 19px;
+    margin-top: 0.1rem;
+    flex: 0 0 auto;
+    color: #fff
+  }
+  @media (min-width: 1024px) and (max-width: 1439px) {
+  font-size: 0.85rem;
+    line-height: 1.05;
+}
+`;
 export const PlatformsGrid = styled.div`
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -192,14 +216,12 @@ export const WhySection = styled.section`
   padding: clamp(4rem, 7vw, 7rem)
     clamp(1.25rem, 4vw, 4rem) 0;
 
-  background-color: #a8077d;
   background-image: ${({ $bg }) => `url(${$bg})`};
 
   /* IMPORTANT */
   background-size: 100% auto;
-  background-position: center center;
   background-repeat: no-repeat;
-
+  padding-top: 2rem;
   overflow: hidden;
   box-sizing: border-box;
 
@@ -219,7 +241,6 @@ export const WhySection = styled.section`
   min-height: clamp(520px, 34vw, 520px);
 
     background-size: 100% auto;
-    background-position: center center;
   }
 
   @media (max-width: 900px) {
@@ -228,7 +249,6 @@ export const WhySection = styled.section`
     padding: 4rem 1.5rem 3rem;
 
     background-size: auto 100%;
-    background-position: center bottom;
   }
 `;
 
@@ -238,7 +258,7 @@ export const WhyCopy = styled.div`
   align-self: center;
   padding-bottom: clamp(4rem, 7vw, 7rem);
   box-sizing: border-box;
-
+  margin-left: 2rem;
   @media (max-width: 900px) {
     max-width: 700px;
     margin: 0 auto;
@@ -287,6 +307,11 @@ export const WhyList = styled.div`
   display: grid;
   gap: 0.85rem;
   margin-top: 1.5rem;
+  @media (min-width: 1024px) and (max-width: 1439px) {
+  gap: 0.55rem;
+    margin-top: 0;
+
+}
 `;
 
 export const CtaSection = styled.section`

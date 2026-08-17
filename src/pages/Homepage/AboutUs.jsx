@@ -23,10 +23,10 @@ import {
   CtaButtons,
   CtaButton,
   CenterText,
+  CheckWhyItem,
 } from "./AboutUs.style";
 
 import softwareImage from "../../assets/main/software.svg";
-import laptopImage from "../../assets/main/laptop.svg";
 import backgroundOne from "../../assets/main/background.svg";
 import backgroundTwo from "../../assets/main/bglap.svg";
 import cubeIcon from "../../assets/main/cube.svg";
@@ -175,10 +175,10 @@ const AboutUs = () => {
           </SectionText>
           <WhyList>
             {whyArmSbc.map((item) => (
-              <CheckItem key={item}>
+              <CheckWhyItem style={{ color: "#FFF" }} key={item}>
                 <img src={whiteTick} alt="" aria-hidden="true" />
                 {item}
-              </CheckItem>
+              </CheckWhyItem>
             ))}
           </WhyList>
         </WhyCopy>
